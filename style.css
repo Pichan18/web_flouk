@@ -1,0 +1,16 @@
+/* กำหนดสไตร์ให้ mainTitle */
+#mainTitle {
+    color: blue;
+    font-size: 32px;
+   text-align: center;
+}
+/* กล่องปกติ */
+.box {
+    background-color: #fffdfd; 
+    padding: 10px;
+    margin: 8px;
+}
+
+#specialBox {
+    border: 4px solid blue;
+}
